@@ -21,7 +21,8 @@ import { City } from './cities/entities/city.entity';
         password: configService.get('DB_PASSWORD'),
         database: configService.get('DB_NAME'),
         entities: [City],
-        synchronize: true
+        synchronize: false,
+        logging: true
       })
         
     }),
